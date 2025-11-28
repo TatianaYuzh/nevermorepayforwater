@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.smallangrycoders.nevermorepayforwater">
+    <item android:id="@+id/add"
+        android:title="@string/add"
+        android:icon="@android:drawable/ic_menu_add"/>
+
+    <item android:id="@+id/deleteAll"
+        android:title="@string/deleteAll"
+        android:icon="@android:drawable/ic_menu_delete"/>
+
+    <!-- 'exit' removed to avoid accidental app exit -->
+    <item android:id="@+id/heat"
+        android:title="@string/menu_heat"
+        android:icon="@android:drawable/ic_menu_manage"/>
+</menu>
